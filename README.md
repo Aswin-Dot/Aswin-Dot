@@ -3,7 +3,7 @@
 Most engineers build what they're told. Most PMs spec what they can't build.  
 I've always been uncomfortable being either of those people.
 
-I'm a **product engineer** — I think before I build, and build what I think. 5+ years shipping mobile apps, 2 years running my own startup end to end, and now leading engineering at [SameGen](https://samegen.com).
+I'm a **product engineer** - I think before I build, and build what I think. 5+ years shipping mobile apps, 2 years running my own startup end to end, and now leading engineering at [SameGen](https://samegen.com).
 
 ---
 
@@ -11,8 +11,8 @@ I'm a **product engineer** — I think before I build, and build what I think. 5
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
-| [SameGen](https://samegen.com) | Social app that connects people of the same generation — I lead engineering (private repo) | React Native · Expo · Bun · PostgreSQL · Claude Code |
-| [normify](https://github.com/Aswin-Dot/normify) | Bulk image normalization CLI + Web UI — born at Pikvita | Node.js · Python · Sharp · Claude Vision |
+| [SameGen](https://samegen.com) | Social app that connects people of the same generation - I lead engineering (private repo) | React Native · Expo · Bun · PostgreSQL · Claude Code |
+| [normify](https://github.com/Aswin-Dot/normify) | Bulk image normalization CLI + Web UI - born at Pikvita | Node.js · Python · Sharp · Claude Vision |
 | [startboard](https://github.com/Aswin-Dot/startboard) | The 6 metrics that matter for early-stage consumer apps | React · Recharts |
 | [prd-to-tasks](https://github.com/Aswin-Dot/prd-to-tasks) | PRD in → structured dev tasks out, powered by Claude | React · Anthropic API |
 | [screenshotter](https://github.com/Aswin-Dot/screenshotter) | App Store screenshots without Figma | React · Canvas API · Claude Vision |
@@ -26,15 +26,15 @@ I'm a **product engineer** — I think before I build, and build what I think. 5
 
 At Pikvita, I was deep in the code when I noticed users dropping off on screens designed to convert them. Mixpanel wasn't making sense. We stopped, went back to users, and rebuilt the core value proposition. Conversion went from 4-8% to 12-16%.
 
-That instinct — stopping to ask *why* before writing a single line — is what I bring into every product and engineering decision.
+That instinct - stopping to ask *why* before writing a single line - is what I bring into every product and engineering decision.
 
 ---
 
 ## How I work
 
-- **Product first** — I write the PRD before I write the code
-- **AI-native** — my team ships through a Claude Code workflow I built: shared skills and reviewer agents that check every change before it merges
-- **Full stack mobile** — React Native, Expo, native modules in Swift and Kotlin, Node.js/Bun backends, from zero to 100k+ downloads
+- **Product first**: I write the PRD before I write the code
+- **AI-native**: my team ships through a Claude Code workflow I built: shared skills and reviewer agents that check every change before it merges
+- **Full stack mobile**: React Native, Expo, native modules in Swift and Kotlin, Node.js/Bun backends, from zero to 100k+ downloads
 
 ---
 
@@ -69,4 +69,4 @@ That instinct — stopping to ask *why* before writing a single line — is what
 
 ---
 
-*If you've ever felt the gap between your product vision and what actually gets shipped — that gap is exactly where I work.*
+*If you've ever felt the gap between your product vision and what actually gets shipped - that gap is exactly where I work.*
